@@ -24,7 +24,7 @@ dependencies = [
     # External Reference Integration Dependencies (Sprint 1)
     "arxiv>=2.1.0",
     "semanticscholar>=0.8.2",
-    "aiohttp>=3.9.0",
+    "aiohttp>=3.14.4",
     "python-dotenv>=1.0.0",
     "feedparser>=6.0.10",
     "requests>=2.32.0",
