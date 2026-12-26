@@ -7,7 +7,7 @@ from contextlib import asynccontextmanager
 
 import click
 
-from fastmcp.utilities.logging import get_logger
+from mcp.server.fastmcp.utilities.logging import get_logger
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.sse import sse_client
 from mcp.client.stdio import stdio_client
